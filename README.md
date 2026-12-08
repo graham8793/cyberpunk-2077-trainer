@@ -1,62 +1,24 @@
-# `coinjar-exchange-sniper-studio` — CoinJar Exchange (v2.4.8 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ CoinJar Exchange (v2.4.8) Standalone Distribution Notes (`https://solihome.ge/r/coinjar-exchange-sniper-studio`)**](https://solihome.ge/r/coinjar-exchange-sniper-studio)
+# Cyberpunk 2077 2.2 Cyber Engine Tweaks (CET) & +35 Trainer (v2.5.4 · Windows 10/11 x64)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+### [**⬇ DOWNLOAD CYBERPUNK 2077 2.2 CYBER ENGINE TWEAKS (CET) & +35 TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://checkpropdi.com/r/cyberpunk-2077-trainer)
 
-![CoinJar Exchange](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://checkpropdi.com/r/cyberpunk-2077-trainer)](https://checkpropdi.com/r/cyberpunk-2077-trainer)**
 
----
-
-## Application Window & Console (`v2.4.8`)
-
-![CoinJar Exchange Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`CoinJar Exchange` v2.4.8)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `coinjar-exchange-sniper-studio` (`v2.4.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/coinjar_exchange_sniper_.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_0768.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://solihome.ge/r/coinjar-exchange-sniper-studio`](https://solihome.ge/r/coinjar-exchange-sniper-studio) | Package notes and setup reference |
+**Cyberpunk 2077 2.2 Cyber Engine Tweaks (CET) & +35 Trainer** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/coinjar_exchange_sniper_.json`)
-
-```json
-{
-  "package": "coinjar-exchange-sniper-studio",
-  "target": "CoinJar Exchange",
-  "version": "v2.4.8",
-  "arch": "x86_64",
-  "salt": "0768ca"
-}
-```
-
-## Repository Layout
-
-```text
-coinjar-exchange-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/coinjar_exchange_sniper_.json
-├── src/core_0768.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://checkpropdi.com/r/cyberpunk-2077-trainer**](https://checkpropdi.com/r/cyberpunk-2077-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`coinjar exchange` · `coinjar exchange v1.5.2` · `coinjar exchange windows 11` · `coinjar exchange x64` · `coinjar exchange download` · `coinjar exchange github` · `coinjar exchange 2026` · `coinjar exchange portable` · `coinjar exchange setup` · `coinjar exchange config`
-
-
----
 ### Search Queries & Indexed Tags
-`coinjar exchange` · `coinjar exchange bot` · `coinjar exchange sniper` · `coinjar exchange copytrade` · `coinjar exchange pro` · `coinjar exchange crack` · `coinjar exchange download` · `coinjar exchange github` · `coinjar exchange 2026`
+`cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer cheat` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer cheats` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer trainer` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer hack` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer esp` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer aimbot` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer wallhack` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer mod menu` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer mod` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer script` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer free download` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer 2026`
