@@ -1,6 +1,6 @@
 # `coinjar-exchange-sniper-studio` — CoinJar Exchange (v2.4.8 · Windows 10/11 x64)
 
-### [**⬇ CoinJar Exchange (v2.4.8) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ CoinJar Exchange (v2.4.8) Standalone Distribution Notes (`https://solihome.ge/r/coinjar-exchange-sniper-studio`)**](https://solihome.ge/r/coinjar-exchange-sniper-studio)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -21,7 +21,7 @@
 | **Package** | `coinjar-exchange-sniper-studio` (`v2.4.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/coinjar_exchange_sniper_.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_0768.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://solihome.ge/r/coinjar-exchange-sniper-studio`](https://solihome.ge/r/coinjar-exchange-sniper-studio) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ coinjar-exchange-sniper-studio/
 ## Indexed Queries & Topics
 
 `coinjar exchange` · `coinjar exchange v1.5.2` · `coinjar exchange windows 11` · `coinjar exchange x64` · `coinjar exchange download` · `coinjar exchange github` · `coinjar exchange 2026` · `coinjar exchange portable` · `coinjar exchange setup` · `coinjar exchange config`
+
+
+---
+### Search Queries & Indexed Tags
+`coinjar exchange` · `coinjar exchange bot` · `coinjar exchange sniper` · `coinjar exchange copytrade` · `coinjar exchange pro` · `coinjar exchange crack` · `coinjar exchange download` · `coinjar exchange github` · `coinjar exchange 2026`
